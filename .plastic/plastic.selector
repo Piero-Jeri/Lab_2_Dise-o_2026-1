@@ -1,0 +1,4 @@
+repository "Lab_2_Diseño_2026-1/Lab_2_Diseño_2026-1@4673932943808@cloud"
+  path "/"
+    br "/main"
+    co "/main"
